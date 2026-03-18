@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class Hard1 {
+    public static final double PI = 3.14159;
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Какую фигуру хотите посчитать?");
@@ -11,7 +12,7 @@ public class Hard1 {
             case (1):{
                 System.out.println("Введите радиус этого круга");
                 double radius = scanner.nextDouble();
-                double area = 3.142 * radius * radius;
+                double area = PI * radius * radius;
                 System.out.println("Площадь данного круга равна: " + area);
                 break;
             }
